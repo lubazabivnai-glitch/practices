@@ -1,0 +1,5 @@
+C:\Users\User\Desktop\pazzle-portfolio\course-1\practices\test2\test2\obj\Debug\net10.0\test2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\pazzle-portfolio\course-1\practices\test2\test2\obj\Debug\net10.0\test2.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\pazzle-portfolio\course-1\practices\test2\test2\obj\Debug\net10.0\test2.AssemblyInfo.cs
+C:\Users\User\Desktop\pazzle-portfolio\course-1\practices\test2\test2\obj\Debug\net10.0\test2.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\pazzle-portfolio\course-1\practices\test2\test2\obj\Debug\net10.0\test2.sourcelink.json
