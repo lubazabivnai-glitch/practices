@@ -31,6 +31,8 @@
 //Console.WriteLine(ShowGreet("luyba", "Polivskoi"));
 
 // задание 1     не знаю я не поняла.вффы ну зделаю как думаю(это все из за плохого инета...)
+using System.Numerics;
+
 Console.WriteLine("Задание 1");
 static void SayHello()
 {
@@ -103,7 +105,67 @@ Console.WriteLine($"Квадрат числа 10 равен {Square(10)}");
 
 //задание 6
 Console.WriteLine("Задание 6");
- 
+
 //мне леньб :_(
+
+
+//практика 2
+
+//var player1 = new Player { Name = "Evgeny" };
+//Console.WriteLine(player1.Level);
+
+//var player2 = new Player { Name = "Evgeny" };
+//Console.WriteLine(player2.Level);
+
+//var player3 = new Player { Name = "Evgeny" };
+//Console.WriteLine(player3.Level);
+//player3.LvlUp();
+//player3.LvlUp();
+//Console.WriteLine(pleyer3 level);
+
+//var player4 = new Player { Name = "Evgeny" };
+//Console.WriteLine(player4.Level);
+
+//var player5 = new Player { Name = "Evgeny" };
+//Console.WriteLine(player5.Level);
+
+
+
+var player1 = new Player("Evgeniy");
+Console.WriteLine(player1.Level);
+player1.LvlUp();
+player1.LvlUp();
+player1.LvlUp();
+
+
+
+public class Player
+{
+    public string Name { get; set; }
+
+    public int Level { get; private set; }
+
+    public Player(string name)
+    {
+        Name = name;
+        Level = 0;
+    }
+
+    public void LvlUp() => Level++;
+
+}
+
+
+//Задание 2. Использование конструктора
+//Добавьте конструктор, принимающий марку автомобиля и начальную скорость:
+//Задание 3. Класс Book
+//Создайте класс Book:
+//свойства: Title, Author, Pages;
+//метод Read(int pages) — выводит сообщение "Вы прочитали X страниц из Y" и не позволяет прочитать больше, чем доступно.
+
+
+
+
+
 
 
